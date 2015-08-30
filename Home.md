@@ -5,9 +5,9 @@
 
 ###Column 2.
 **Q: sequential file that contains 4 billion 32-bit integers in random order, find the missing one**
-Solution 1 (with ample memory)
+####Solution 1 (with ample memory)
 2^32 = 4,294,967,296
 to represent it in bitmap, dedicate 536,870,912 8 -bit bytes. 
-Solution 2 (binary search thinking)
+####Solution 2 (binary search thinking)
 with two counters to count the number above midPoint and below midPoint. 
 
