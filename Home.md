@@ -10,4 +10,9 @@
 to represent it in bitmap, dedicate 536,870,912 8 -bit bytes. 
 ####Solution 2 (binary search thinking)
 with two counters to count the number above midPoint and below midPoint. 
+**Q: rotate two segments in an array, abcdefg => defgabc
+####Solution: simplify the question and let array to be two segments, ab, have a reverse function, reverse(i, j)
+reverse(0, i-1) => cbadefg
+reverse(i, n-1) => cbagfed
+reverse(0, n-1) => defgabc
 
